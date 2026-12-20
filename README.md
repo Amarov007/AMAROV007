@@ -1,120 +1,80 @@
 <div align="center">
 
-<img src="banner.svg" alt="Amar Al Mostafa, web developer, customer success and community lead" width="100%">
+[![Amar Al Mostafa, web developer, customer success and community lead](./banner.svg)](https://github.com/Amarov007)
 
-<br>
+Web Developer · Customer Success & Community Lead  
+I build web platforms and onboarding experiences that make digital products easy to understand and safe to use.
 
-[Profile](#profile) · [Experience](#experience) · [How I work](#how-i-work) · [Selected work](#selected-work) · [Toolkit](#toolkit) · [Contact](#contact)
+[Profile](#profile) · [Experience](#experience) · [How I Work](#how-i-work) · [Selected Work](#selected-work) · [Toolkit](#toolkit) · [Contact](#contact)
 
-<a href="https://t.me/Amarov007"><img src="https://img.shields.io/badge/Telegram-@Amarov007-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a>
-<a href="mailto:amarov0077@gmail.com"><img src="https://img.shields.io/badge/Email-amarov0077@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0f172a?style=flat-square&logo=vercel&logoColor=white)](https://portfolio-amarov007.vercel.app/ar)
+[![Telegram](https://img.shields.io/badge/Telegram-@Amarov007-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/Amarov007)
+[![Email](https://img.shields.io/badge/Email-amarov0077@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:amarov0077@gmail.com)
 
 </div>
 
-<img src="divider.svg" width="100%" alt="">
+---
 
 ## Profile
 
-<img src="stats.svg" width="100%" alt="1,600+ users onboarded in 5 months, 6+ years in operations, team of 3 led, Arabic and English">
+![1,600+ users onboarded in 5 months, 6+ years in operations, team of 3 led, Arabic and English](./stats.svg)
 
-<br>
+* 1,600+ users onboarded in 5 months · 6+ years in digital platform operations · Team of 3 led.
+* Background: Support and community operations for international digital platforms, paired with a degree in Visual Arts & Graphic Communication (2018).
+* Edge: Calm communication under pressure, clear documentation, and the technical skills to fix a problem at its source instead of answering it twice.
+* Languages: Arabic (Native) · English (Fluent) · Availability: Open to remote roles.
 
-| | |
-|---|---|
-| **What I do** | I build web platforms and onboarding experiences that make digital products easy to understand and safe to use. |
-| **Background** | Six years running support and community operations for international digital platforms, with a foundation in visual arts and graphic communication. |
-| **What I bring** | Calm communication under pressure, clear documentation, and the technical skills to fix a problem at its source instead of answering it twice. |
-| **Education** | Visual Arts and Graphic Communication, graduate 2018. Continuing self-directed study in customer relationship management and digital strategy. |
-| **Languages** | Arabic (native) · English (fluent, full professional proficiency) |
-| **Availability** | Open to remote roles |
-
-<img src="divider.svg" width="100%" alt="">
+---
 
 ## Experience
 
-<img src="experience.svg" width="100%" alt="Experience timeline: Team Leader and Growth Partner, Web Developer, Senior Community Moderator, Customer Success and Content Specialist">
+![Experience timeline](./experience.svg)
 
-<img src="divider.svg" width="100%" alt="">
+* Team Leader & Growth Partner — Leading support teams, scaling acquisition funnels, and tracking KPI drop-offs.
+* Web Developer — Building responsive web interfaces, stores, and onboarding flows deployed on Vercel.
+* Senior Community Moderator — Conflict resolution, crisis handling during high-traffic periods, and community safety.
+* Customer Success & Content Specialist — Knowledge bases, FAQs, step-by-step guides, and video walkthroughs.
 
-## How I work
+---
 
-Every product is a journey with four stages. Each stage has its own tools, and each one is measured.
+## How I Work
 
-<img src="journey.svg" width="100%" alt="Acquire, onboard, support, retain">
+Every product is a journey with four measurable stages: Acquire → Onboard → Support → Retain.
 
-<img src="divider.svg" width="100%" alt="">
+![Acquire, onboard, support, retain](./journey.svg)
 
-## Selected work
+---
 
-<img src="projects.svg" width="100%" alt="AMAR-X007 Hub, Amarix007 Store and Trading Platform">
+## Selected Work
 
-<table>
-<tr>
-<td width="33%" align="center"><a href="https://amaro-007.vercel.app"><b>Open AMAR-X007 Hub</b></a></td>
-<td width="33%" align="center"><a href="https://github.com/Amarov007/Amarix007-store"><b>View Amarix007 Store</b></a></td>
-<td width="33%" align="center"><a href="https://github.com/Amarov007/Trading-Platform"><b>View Trading Platform</b></a></td>
-</tr>
-</table>
+![Selected Work](./projects.svg)
 
-<img src="divider.svg" width="100%" alt="">
+| Project | Focus | Tech | Links |
+| :--- | :--- | :--- | :--- |
+| [Amarix007 Store](https://github.com/Amarov007/Amarix007-store) | E-commerce storefront and store scripts | JavaScript | [Repo](https://github.com/Amarov007/Amarix007-store) |
+| [Alliance Strategy Bot](https://github.com/Amarov007/-Alliance_strategy_bot) | Automated strategy bot | TypeScript | [Repo](https://github.com/Amarov007/-Alliance_strategy_bot) |
+| [AMAROV007 PropFirm](https://github.com/Amarov007/AMAROV007-PROPFIRM-) | Trading platform interface | HTML / CSS / JS | [Repo](https://github.com/Amarov007/AMAROV007-PROPFIRM-) |
+| [Business Exhibition](https://github.com/Amarov007/AMAROV007-Business-Exhibition) | Business showcase platform | HTML / CSS / JS | [Repo](https://github.com/Amarov007/AMAROV007-Business-Exhibition) |
+
+---
 
 ## Toolkit
 
-<img src="toolkit.svg" width="100%" alt="Toolkit: support desk, platforms, web">
+![Toolkit](./toolkit.svg)
 
-<details>
-<summary><b>Full capability list</b></summary>
-<br>
+* Support & Community: Live chat, tickets, email, onboarding, moderation, crisis handling, knowledge bases & FAQs.
+* Growth & Operations: Funnels (Telegram, YouTube, X), team leadership & coaching, partnerships, KPI & drop-off analysis.
+* Web & Content: HTML, CSS, JavaScript, TypeScript, responsive UI, SEO, Vercel deployment, guides & infographics.
 
-<table>
-<tr>
-<td width="33%" valign="top">
-
-**Support and community**
-
-- Live chat, tickets and email
-- User onboarding and education
-- Community moderation and conflict resolution
-- Crisis handling in high-traffic periods
-- Knowledge base, FAQs and step-by-step guides
-
-</td>
-<td width="33%" valign="top">
-
-**Growth and operations**
-
-- Acquisition funnels on Telegram, YouTube and X
-- Team leadership, training and coaching
-- Partnership management
-- KPI tracking and funnel drop-off analysis
-- Feedback collection for product teams
-
-</td>
-<td width="33%" valign="top">
-
-**Web and content**
-
-- HTML, CSS and JavaScript
-- Responsive, user-centred interfaces
-- SEO and content management
-- Deployment on Vercel
-- Guides, video walkthroughs and infographics
-
-</td>
-</tr>
-</table>
-
-</details>
-
-<img src="divider.svg" width="100%" alt="">
+---
 
 ## Contact
 
-I am looking for remote roles where support, community and web skills meet: customer success, community operations, onboarding and web development.
+Looking for remote roles where support, community, and web development meet.
 
-<a href="https://t.me/Amarov007"><img src="https://img.shields.io/badge/Message%20me%20on%20Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Message me on Telegram"></a>
-<a href="mailto:amarov0077@gmail.com"><img src="https://img.shields.io/badge/Send%20an%20email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email"></a>
+<div align="center">
 
-<br>
+[![Message on Telegram](https://img.shields.io/badge/Message_me_on_Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Amarov007)
+[![Send an Email](https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amarov0077@gmail.com)
 
-<img src="footer.svg" width="100%" alt="Clear for users. Calm under pressure. Documented for the next person.">
+</div>
